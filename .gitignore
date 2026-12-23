@@ -1,0 +1,21 @@
+# compiled program and test programs
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+HealthcareDispatch
+tests/test_decision_tree
+tests/test_avl
+tests/test_hash_table
+tests/test_graph
+tests/test_queue
+
+# SFML library files (each member copies these from C:\SFML\bin)
+*.dll
+
+# Visual Studio build folders
+.vs/
+x64/
+Debug/
+Release/
