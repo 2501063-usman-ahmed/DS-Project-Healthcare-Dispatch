@@ -1,0 +1,19 @@
+Q|Is the patient unconscious or not breathing?
+R|10|CRITICAL: Possible cardiac or breathing arrest. Start CPR, send ambulance now.
+Q|Does the patient have chest pain?
+Q|Is the pain spreading to the arm, jaw or back?
+R|9|CRITICAL: Possible heart attack. Send ambulance immediately.
+R|6|URGENT: Chest pain. Needs an ECG check soon.
+Q|Is there heavy bleeding?
+Q|Is the bleeding from the head, chest or stomach?
+R|9|CRITICAL: Serious injury with heavy bleeding. Send ambulance immediately.
+R|7|SERIOUS: Heavy bleeding. Apply pressure and go to hospital.
+Q|Does the patient have difficulty breathing?
+R|8|SERIOUS: Breathing difficulty. Needs oxygen and quick check.
+Q|Does the patient have a high fever (above 39 C)?
+Q|Is the patient confused, very sleepy or having fits (seizures)?
+R|7|SERIOUS: High fever with confusion or fits. Send ambulance.
+R|4|MODERATE: High fever. Rest, fluids and see a doctor.
+Q|Is there severe pain anywhere in the body?
+R|5|MODERATE: Severe pain. Needs a doctor check.
+R|2|MINOR: No serious signs. Can visit a clinic.

@@ -1,0 +1,5 @@
+Q|Fever?
+R|6|Fever result
+Q|Pain?
+R|4|Pain result
+R|1|Healthy
